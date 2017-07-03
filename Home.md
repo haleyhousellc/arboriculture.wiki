@@ -1,3 +1,3 @@
 Welcome to the arboriculture wiki!
 
-See the [full documentation](https://haleyga.github.io/arboriculture) to get started.
+See the [full documentation](https://haleyhousellc.github.io/arboriculture) to get started.
